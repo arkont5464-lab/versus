@@ -1,0 +1,345 @@
+html,
+body,
+div,
+span,
+applet,
+object,
+iframe,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+blockquote,
+pre,
+a,
+abbr,
+acronym,
+address,
+big,
+cite,
+code,
+del,
+dfn,
+em,
+img,
+ins,
+kbd,
+q,
+s,
+samp,
+small,
+strike,
+strong,
+sub,
+sup,
+tt,
+var,
+b,
+u,
+i,
+center,
+dl,
+dt,
+dd,
+ol,
+ul,
+li,
+fieldset,
+form,
+label,
+legend,
+table,
+caption,
+tbody,
+tfoot,
+thead,
+tr,
+th,
+td,
+article,
+aside,
+canvas,
+details,
+embed,
+figure,
+figcaption,
+footer,
+header,
+hgroup,
+menu,
+nav,
+output,
+ruby,
+section,
+summary,
+time,
+mark,
+audio,
+video {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    font-size: 100%;
+    font: inherit;
+    vertical-align: baseline;
+}
+
+article,
+aside,
+details,
+figcaption,
+figure,
+footer,
+header,
+hgroup,
+menu,
+nav,
+section {
+    display: block;
+}
+
+body {
+    line-height: 1;
+    font-family: "Lato", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+/* 
+      font-family: "Open Sans", sans-serif;
+      font-optical-sizing: auto;
+      font-variation-settings: "wdth" 100;
+    */
+
+ol,
+ul {
+    list-style: none;
+}
+
+blockquote,
+q {
+    quotes: none;
+}
+
+blockquote:before,
+blockquote:after,
+q:before,
+q:after {
+    content: '';
+    content: none;
+}
+
+table {
+    border-collapse: collapse;
+    border-spacing: 0;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+/*HEADER*/
+.header {
+    position: absolute;
+    width: 100%;
+    top: 28px;
+    left: 0px;
+}
+
+.header .container {
+    max-width: 940px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+}
+
+ul {
+    display: flex;
+    gap: 40px;
+    font-size: 11px;
+    line-height: 17px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: #999999;
+}
+
+.logo {
+    font-size: 24px;
+    line-height: 30px;
+    letter-spacing: 0px;
+    color: rgb(255, 255, 255);
+    text-transform: uppercase;
+}
+
+li:hover {
+    color: #00D6B4;
+}
+
+/*banner*/
+.banner .container {
+    max-width: 940px;
+    margin: 0 auto;
+    text-align: center;
+    padding-top: 226px;
+    padding-bottom: 140px;
+}
+
+.banner {
+    background-image: url('images/1.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: bottom;
+}
+
+.banner h1 {
+    font-weight: 400;
+    font-size: 48px;
+    line-height: 53px;
+    letter-spacing: 0px;
+    color: rgb(255, 255, 255);
+    max-width: 465px;
+    margin: 0 auto;
+    margin-bottom: 29px;
+}
+
+.banner a {
+    font-weight: 400;
+    font-size: 13px;
+    line-height: 19px;
+    letter-spacing: 0px;
+    text-transform: uppercase;
+    color: #00D6B4;
+    border: 1px solid #00D6B4;
+    padding: 10px 26px;
+    border-radius: 3px;
+    display: inline-block;
+    transition: all 0.2s;
+}
+
+.banner a:hover {
+    scale: 1.2;
+}
+
+/*latest-work*/
+.latest-work {
+    background-color: #222222;
+}
+
+.latest-work .container {
+    margin: 0 auto;
+    max-width: 940px;
+    background-color: #222222;
+}
+
+.frame {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.frame img {
+    width: calc(100% / 3 - 40px / 3);
+    /*!!!!*/
+}
+
+.latest-work h2 {
+    font-size: 25px;
+    line-height: 30px;
+    letter-spacing: 0px;
+    text-align: center;
+    color: #ffffff;
+    margin-bottom: 33px;
+}
+
+/*footer*/
+.footer {
+    background-color: #222222;
+    height: 122px;
+    padding-top: 35.95px;
+    padding-bottom: 36.05px;
+}
+
+.footer .container {
+    background-color: #222222;
+    max-width: 940px;
+    max-height: 50px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.footer p {
+    color: #999999;
+    font-family: "Open Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-variation-settings: "wdth" 100;
+    margin-top: 10px;
+}
+
+.footer a {
+    color: #C2C2C2;
+    font-size: 18px;
+    line-height: 22px;
+    text-transform: uppercase;
+}
+
+@media(max-width: 1000px) {
+    .latest-work .container {
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+}
+
+@media(max-width: 650px) {
+    .frame {
+        gap: 10px;
+    }
+
+    .frame img {
+        width: calc(100% / 3 - 20px / 3);
+    }
+}
+
+@media(max-width: 450px) {
+    ul {
+        gap: 15px;
+    }
+    .frame img {width: 100%;}
+
+    .banner h1 {
+        font-size: 40px;
+        line-height: 44px;
+    }
+
+    .banner .container {
+        padding-left: 10px;
+        padding-right: 10px;
+        padding-top: 169px;
+        padding-bottom: 120px;
+    }
+
+    .banner a {
+        font-size: 12px;
+        padding: 10px 22px;
+    }
+}
+
+@media(max-width: 380px) {
+    ul {
+        font-size: 9px;
+    }
+
+    .banner h1 {
+        font-size: 38px;
+        line-height: 36px;
+    }
+}
